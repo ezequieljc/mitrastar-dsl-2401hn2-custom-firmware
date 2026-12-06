@@ -1,0 +1,13 @@
+# nunca versionar firmware (proprietario + contem chaves privadas)
+*.bin
+*.sqfs
+*.trx
+
+# artefatos de build
+build_root/
+work/
+*.o
+__pycache__/
+
+# ferramentas externas (clone a parte)
+firmware-mod-kit/
