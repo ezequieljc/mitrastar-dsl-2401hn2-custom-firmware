@@ -33,6 +33,16 @@ dá no mesmo. A imagem derivada carrega os componentes padrão de fábrica do st
   lido direto do aparelho.
 - Atalhos diretos pras páginas do configurador avançado (`login_advance`).
 
+## Telas
+
+O painel, com uptime, memória e mapa de rede lidos ao vivo do aparelho:
+
+![Painel da Sophia X](docs/sophiax-home.png)
+
+O terminal, rodando como root no próprio roteador (kernel 2.6.36 MIPS):
+
+![Terminal da Sophia X](docs/sophiax-terminal.png)
+
 ## Como funciona (resumo)
 
 O firmware é um `.bin` com um cabeçalho de 512 bytes, o kernel, um squashfs 4.0
