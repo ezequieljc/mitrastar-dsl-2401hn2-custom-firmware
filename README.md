@@ -13,6 +13,15 @@ mexer, aqui está tudo que precisa pra montar a imagem você mesmo.
 > bootloader não é tocado (dá pra recuperar por serial), mas assuma o risco.
 > Leia [docs/flashing.md](docs/flashing.md) antes.
 
+## Baixar
+
+Tem uma imagem pronta em **[Releases](../../releases/latest)**
+(`sophiax-DSL-2401HN2-E1C-b19.bin`), montada a partir do stock da
+`BR_SA_g003_114WUQ0b19` com os scripts deste repo. Se preferir não confiar num
+binário meu — e eu recomendo não confiar —, [monte o seu](#montando-a-sua-imagem),
+dá no mesmo. A imagem derivada carrega os componentes padrão de fábrica do stock
+(as mesmas chaves que já vêm na imagem pública do fabricante).
+
 ## O que tem
 
 - Interface **Sophia X** (dark, responsiva) servida em

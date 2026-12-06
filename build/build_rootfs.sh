@@ -59,6 +59,14 @@ fakeroot sh -c '
   # (opcional) gancho de boot em /dev/mtdblock* fica a cargo de quem quiser
   # persistencia; no DSL-2401HN2 testado NAO ha /app gravavel. Veja o README.
 
+  # Remove binarios de debug/estatistica sem uso na UI, pra a imagem caber na
+  # particao rootfs (0x00aa7eb0 = ~10.66 MB). Sao opcionais e nada do sistema
+  # base os referencia. Sem isso o squashfs estoura a particao por ~67 KB.
+  rm -f "'"$WORK"'/root/usr/sbin/strace" \
+        "'"$WORK"'/root/usr/sbin/mpstat" \
+        "'"$WORK"'/root/usr/sbin/sftp" \
+        "'"$WORK"'/root/usr/sbin/sftp-server"
+
   chmod 755 "$CGI/sophiax_term.cgi" "$CGI/sophiax_info.cgi"
   chmod 644 "$UI/index.html" "$UI/sophiax.css" "$UI/sophiax.js"
   chown -R 0:0 "$CGI/sophiax_term.cgi" "$CGI/sophiax_info.cgi" "$UI"
